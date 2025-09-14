@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Portal</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.3/TweenMax.min.js"
+        integrity="sha256-lPE3wjN2a7ABWHbGz7+MKBJaykyzqCbU96BJWjio86U=" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+    
+    <div class="wrapper">
+
+    <div class="bg"></div>
+    <nav class="navbar">
+        <div class="logo">Kalinga Jyoti</div>
+        <div class="logo1">Utkal Diwas Ticket Distribution and Verification Portal
+        </div>
+      
+    </nav>
+    
+    <div class="img-wrapper">
+        <div class="img"></div>
+        <div class="block"></div>
+    </div>
+  
+   <div class="text">
+       <h1>
+           <span class="text-bar">Utkal<label>Diwas</label></span>
+       </h1>
+       <p>
+           <span class="text-bar">Celebration:- 18 April <br></span>
+       </p>
+       <p>
+        <span class="text-bar">Venue:- AB-1 Portico </span>
+       </p>
+   </div>
+   
+    <div class="bottomnav">
+        <div class="next">Tasty food and a lot of fun </div>
+
+        <div class="nav">
+            <ul>
+                <li>
+                    <ion-icon name="ios-arrow-up"></ion-icon>
+                </li>
+                <li>
+                    <ion-icon name="ios-arrow-down"></ion-icon>
+                </li>
+            </ul>
+            <div class="bottomnav-img"></div>
+        </div>
+    </div>
+</div>
+
+    <script>
+       TweenMax.to(".bg", 2,{
+           width:"100%",
+           ease:Expo.easeInOut
+       })
+       
+       TweenMax.from(".navbar", 1.5,  {
+           delay:2.5,
+           opacity:0,
+           y:20,
+           ease:Expo.easeInOut
+       })
+       
+        TweenMax.from(".text h1 .text-bar", 1.5,  {
+           delay:1.6,
+           y:"100%",
+           ease:Expo.easeInOut
+       })
+       TweenMax.from(".text p .text-bar", 1.5,  {
+           delay:2,
+           y:"100%",
+           ease:Expo.easeInOut
+       })
+        
+        TweenMax.from(".bottomnav", 1.5,  {
+           delay:3.2,
+           opacity:0,
+           y:30,
+           ease:Expo.easeInOut
+       })
+       TweenMax.from(".bottomnav .next", 1.5,  {
+           delay:3.5,
+           opacity:0,
+           x:-20,
+           ease:Expo.easeInOut
+       })
+    </script>
+</body>
+
+</html>

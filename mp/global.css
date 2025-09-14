@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+    line-height: normal;
+}
+
+:root {
+    /* fonts */
+    --font-kodchasan: Kodchasan;
+
+    /* Colors */
+    --color-white: #fff;
+    --color-thistle: #b09dc8;
+}

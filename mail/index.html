@@ -1,0 +1,43 @@
+<html>
+  <head>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  </head>
+  <body>
+    <h1>send email</h1>
+    sender name
+    <input type="text" id="Sendername" /><br />
+    To (Email)
+    <input type="text" id="to" /><br />
+    Subject
+    <input type="text" id="subject" /><br />
+    Reply To(Email)
+    <input type="text" id="replyto" /><br />
+    Message<br />
+    <textarea id="message" cols="40" rows="8"></textarea><br />
+    <button onclick="sendMail();">send</button>
+
+    <script>
+      function sendMail() {
+        (function () {
+          emailjs.init("lmheNHRuQhptqVYyW");
+        })();
+        var params = {
+          Sendername: document.querySelector("#Sendername").value,
+          to: document.querySelector("#to").value,
+          subject: document.querySelector("#subject").value,
+          replyto: document.querySelector("#replyto").value,
+          message: document.querySelector("#message").value,
+        };
+
+        var serviceID = "service_7uuwoh8";
+        var templateID = "template_blvxita";
+        emailjs
+          .send(serviceID, templateID, params)
+          .then((res) => {
+            alert("Email sent");
+          })
+          .catch();
+      }
+    </script>
+  </body>
+</html>
